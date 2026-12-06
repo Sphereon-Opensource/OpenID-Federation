@@ -89,6 +89,7 @@ io.matthewnelson.encoding:core:2.4.0=jvmMainRuntimeClasspath,jvmRuntimeClasspath
 me.tatarka.inject:kotlin-inject-runtime-jvm:0.9.0=jvmMainRuntimeClasspath,jvmRuntimeClasspath
 me.tatarka.inject:kotlin-inject-runtime:0.9.0=jvmMainRuntimeClasspath,jvmRuntimeClasspath
 net.java.dev.jna:jna:5.18.1=jvmMainRuntimeClasspath,jvmRuntimeClasspath
+org.bouncycastle:bcprov-jdk18on:1.85.2=jvmMainRuntimeClasspath,jvmRuntimeClasspath
 org.jetbrains.kotlin:kotlin-bom:2.4.20=jvmMainRuntimeClasspath,jvmRuntimeClasspath
 org.jetbrains.kotlin:kotlin-stdlib-common:2.4.20=jvmMainRuntimeClasspath
 org.jetbrains.kotlin:kotlin-stdlib-jdk7:2.4.20=jvmMainRuntimeClasspath,jvmRuntimeClasspath
